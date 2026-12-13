@@ -1,0 +1,29 @@
+# SPDX-License-Identifier: CC0-1.0
+# SPDX-FileCopyrightText: NONE
+
+# KiCad 
+*.bak
+*.bck
+*.dcm
+*cache.lib 
+*.kicad_pcb-bak
+*.lck
+*.sch-bak
+*_jlcpcb.csv
+
+*_autosave*
+
+*backups/
+*-backup/
+
+dcf77ant.net
+dcf77ant.xml
+fp-info-cache
+place_footprints.ini
+place_footprints.log
+
+# other backup files
+*~
+\#*#
+
+.history
