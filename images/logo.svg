@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!--
+SPDX-FileCopyrightText: 2026 Benedikt Spranger <b.spranger@linutronix.de>
+
+SPDX-License-Identifier: CC-BY-NC-ND-4.0
+-->
+
+<svg
+   xmlns="http://www.w3.org/2000/svg"
+   width="400"
+   height="400">
+  <rect width="300" height="290" x="5" y="5" rx="20" ry="20" fill="blue" />
+  <g stroke="red" fill="none" stroke-width="30" stroke-linecap="round">
+    <path d="M 20 50 L 70 50 M 20 100 L 70 100 M 170 100 L 220 100 M 80 150 L 120 150 M 20 200 L 70 200 M 120 200 L 170 200 M 20 250 L 70 250 M 120 250 L 170 250"/>
+    <circle r="7.5" cx="120" cy="50" fill="red" />
+    <circle r="7.5" cx="170" cy="50" fill="red" />
+
+    <circle r="7.5" cx="120" cy="100" fill="red" />
+    <circle r="7.5" cx="270" cy="100" fill="red" />
+
+    <circle r="7.5" cx="30" cy="150" fill="red" />
+    <circle r="7.5" cx="170" cy="150" fill="red" />
+
+    <circle r="7.5" cx="220" cy="200" fill="red" />
+    <circle r="7.5" cx="280" cy="200" fill="red" />
+
+    <circle r="7.5" cx="220" cy="250" fill="red" />
+    <circle r="7.5" cx="280" cy="250" fill="red" />
+  </g>
+  <g stroke="black" stroke-width="10" stroke-linecap="round">
+    <circle r="140" cx="150" cy="150" fill="none" />
+    <path d="M 120 60 L 150 30 L 180 60 M 120 90 L 150 60 L 180 90 M 150 30 L 150 150 L 200 200" fill="none"/>
+  </g>
+
+</svg>
