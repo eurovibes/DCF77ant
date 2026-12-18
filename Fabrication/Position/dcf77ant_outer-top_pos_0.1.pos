@@ -1,0 +1,17 @@
+### Module positions - created on Fri 18 Dec 2026 16:02:48  ###
+### Printed by KiBot
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref   Val         Package             PosX      PosY       Rot        Side
+C3      10n         C_0402_1005Metric   26.2000   -43.8125   0.0000     top 
+C4      100n        C_0402_1005Metric   27.9000   -40.2500   0.0000     top 
+C5      100u        CP_Elec_6.3x7.7     21.5000   -29.0000   -90.0000   top 
+Q2      MMBFJ113    SOT-23              19.4500   -36.0625   90.0000    top 
+Q3      MMBT5550L   SOT-23              25.7000   -37.3125   90.0000    top 
+Q4      MMBT5550L   SOT-23              21.9500   -39.3125   90.0000    top 
+R1      680         R_0402_1005Metric   22.4500   -36.3125   0.0000     top 
+R2      1k          R_0402_1005Metric   23.4500   -42.3125   0.0000     top 
+R3      4k7         R_0402_1005Metric   25.7000   -42.3125   0.0000     top 
+R4      22k         R_0402_1005Metric   25.2000   -40.0625   180.0000   top 
+R5      1k          R_0402_1005Metric   28.5000   -37.7500   90.0000    top 
+## End

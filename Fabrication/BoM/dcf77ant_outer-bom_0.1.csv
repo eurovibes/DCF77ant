@@ -1,0 +1,27 @@
+Row,Referencias,Parte,Valor,P/N,Fabricante,Cod. Digi-Key,Footprint,Descripción,Quantity Per PCB
+1,C5,C_Polarized,100 µF,,,,CP_Elec_6.3x7.7,,1
+2,C1 C3 C4,C,C,,,,C_Disc_D4.7mm_W2.5mm_P5.00mm,,3
+3,C2,C_Trim,C_Trim,,,,C_Disc_D6.0mm_W4.4mm_P5.00mm,,1
+4,J1,Conn_01x02,Coil,,,,SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm,,1
+5,J2,Conn_Coaxial,OUT,,,,SMA_Amphenol_901-143_Horizontal,,1
+6,L1,L,20 mH,,,,L_Radial_D10.0mm_P5.00mm_Fastron_07M,,1
+7,Q2,MMBFJ113,MMBFJ113,,,,SOT-23,,1
+8,Q3 Q4,MMBT5550L,MMBT5550L,,,,SOT-23,,2
+9,R1 R2 R3 R4 R5,R,680 Ω,,,,R_0402_1005Metric,,5
+
+
+
+
+
+Project info:
+Schematic:,dcf77ant_outer
+Variant:,default
+Revision:,0.1
+Date:,2026-12-17
+KiCad Version:,10.0.5-unknown-202607221313~667fa36054~ubuntu25.10.1
+Statistics:
+Component Groups:,9
+Component Count:,16
+Fitted Components:,16
+Number of PCBs:,1
+Total Components:,16
